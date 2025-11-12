@@ -1,0 +1,439 @@
+/* === Asosiy asosiy dizayn === */
+.box {
+  max-width: 1440px;
+  height: 56px;
+  background-color: white;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  margin: 0 auto;
+}
+
+.box1 {
+  display: flex;
+  gap: 30px;
+  font-size: 16px;
+  color: #1C1B1B;
+}
+
+.box2 img {
+  width: 120px;
+}
+
+.box3 {
+  display: flex;
+  gap: 20px;
+}
+
+/* === Hero section === */
+.box4 {
+  width: 100%;
+  background-color: #F0EFEB;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  flex-wrap: wrap;
+  padding: 50px 20px;
+}
+
+.box5 {
+  width: 544px;
+  height: auto;
+  margin-left: 190px;
+
+  h1 {
+    font-size: 60px;
+    line-height: 1.2;
+  }
+
+  p {
+    font-size: 24px;
+  }
+
+  button {
+    width: 129px;
+    height: 36px;
+    background-color: #000000;
+    border: none;
+    border-radius: 100px;
+    color: white;
+    cursor: pointer;
+  }
+}
+
+.box6 {
+  width: 599px;
+  height: auto;
+
+  img {
+    width: 100%;
+    height: auto;
+  }
+}
+
+/* === Text Center === */
+.box7 {
+  max-width: 1060px;
+  margin: 50px auto;
+  text-align: center;
+
+  b {
+    font-size: 36px;
+  }
+
+  p {
+    font-size: 20px;
+  }
+}
+
+/* === Product section === */
+.box8 {
+  max-width: 1064px;
+  margin: 0 auto;
+}
+
+.box9 {
+  text-align: center;
+
+  b {
+    font-size: 36px;
+  }
+}
+
+.box10 {
+  max-width: 1124px;
+  margin: 40px auto;
+  display: flex;
+  justify-content: space-around;
+  flex-wrap: wrap;
+  gap: 40px;
+}
+
+.box11 {
+  width: 314px;
+  height: auto;
+  text-align: center;
+
+  img {
+    width: 100%;
+    height: auto;
+  }
+
+  p {
+    font-size: 18px;
+  }
+}
+
+.b {
+  text-decoration: underline;
+}
+
+/* === Category blocks === */
+.box13,
+.box16 {
+  max-width: 1550px;
+  background-color: #cccccc4d;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  padding: 50px 20px;
+  flex-wrap: wrap;
+}
+
+.box16 {
+  background-color: #cccccc99;
+}
+
+.box14,
+.box18 {
+  width: 500px;
+
+  img {
+    width: 100%;
+    height: auto;
+  }
+}
+
+.box15,
+.box17 {
+  width: 500px;
+
+  b {
+    font-size: 36px;
+  }
+
+  p {
+    font-size: 24px;
+  }
+
+  h5 {
+    font-size: 17px;
+    text-decoration: underline;
+  }
+}
+
+/* === Features === */
+.box19 {
+  width: 90%;
+  font-size: 36px;
+  margin: 100px auto 0;
+  text-align: center;
+}
+
+.box20 {
+  max-width: 1088px;
+  margin: 50px auto;
+  display: flex;
+  justify-content: space-around;
+  flex-wrap: wrap;
+  gap: 40px;
+}
+
+.box21,
+.box22,
+.box23,
+.box24,
+.box25,
+.box26 {
+  width: 250px;
+  text-align: center;
+
+  div {
+    width: 70px;
+    height: 70px;
+    border-radius: 50%;
+    margin: 0 auto;
+  }
+
+  b {
+    font-size: 22px;
+  }
+}
+
+.box21 div { background-color: aqua; }
+.box22 div { background-color: #33D3BC; }
+.box23 div { background-color: #18A5C6; }
+.box24 div { background-color: #D38F62; }
+.box25 div { background-color: #F94C43; }
+.box26 div { background-color: #D399FF; }
+
+/* === Interview Cards === */
+.box27 {
+  max-width: 705px;
+  margin: 50px auto;
+  font-size: 30px;
+  text-align: center;
+}
+
+.box28 {
+  max-width: 1600px;
+  background-color: #F0F0F0;
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-around;
+  align-items: flex-start;
+  flex-wrap: wrap;
+  padding: 40px 20px;
+}
+
+.box29 {
+  max-width: 287px;
+  text-align: center;
+  margin-bottom: 40px;
+
+  img {
+    width: 100%;
+    height: auto;
+  }
+
+  b {
+    font-size: 22px;
+  }
+
+  p {
+    font-size: 18px;
+  }
+
+  h5 {
+    font-size: 16px;
+    text-decoration: underline;
+  }
+}
+
+/* === Subscribe === */
+.box30 {
+  text-align: center;
+  margin-top: 70px;
+
+  b {
+    font-size: 36px;
+  }
+
+  h5 {
+    font-size: 17px;
+  }
+}
+
+.box31 {
+  max-width: 426px;
+  margin: 30px auto;
+}
+
+.box32,
+.box33 {
+  width: 100%;
+  margin-bottom: 20px;
+}
+
+.box32 {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+
+  div {
+    flex: 1;
+    height: 35px;
+    border: 1px solid black;
+    color: #A0A0A0;
+    display: flex;
+    align-items: center;
+    padding: 0 10px;
+  }
+}
+
+.box33 {
+  div {
+    width: 100%;
+    height: 35px;
+    border: 1px solid black;
+    color: #A0A0A0;
+    display: flex;
+    align-items: center;
+    padding: 0 10px;
+  }
+
+  button {
+    width: 115px;
+    height: 33px;
+    background-color: #000000;
+    color: white;
+    border: none;
+    border-radius: 100px;
+    margin: 20px auto 0;
+    display: block;
+    cursor: pointer;
+  }
+}
+
+/* === Footer === */
+.box34 {
+  max-width: 1550px;
+  background-color: #000;
+  color: white;
+  display: flex;
+  justify-content: space-around;
+  align-items: flex-start;
+  flex-wrap: wrap;
+  padding: 50px 20px;
+  margin: 0 auto;
+
+  i {
+    margin-right: 10px;
+  }
+}
+
+.box35,
+.box36,
+.box37 {
+  width: 250px;
+}
+
+/* === RESPONSIVE === */
+
+/* 📱 Mobile */
+@media (max-width: 768px) {
+  .box {
+    flex-direction: column;
+    height: auto;
+    padding: 10px 0;
+  }
+
+  .box1 {
+    flex-direction: column;
+    gap: 10px;
+    text-align: center;
+  }
+
+  .box4 {
+    flex-direction: column;
+    margin: 0;
+    padding: 20px;
+  }
+
+  .box5 {
+    margin: 0;
+    width: 100%;
+    text-align: center;
+
+    h1 {
+      font-size: 36px;
+    }
+
+    p {
+      font-size: 18px;
+    }
+  }
+
+  .box6 {
+    width: 100%;
+  }
+
+  .box10 {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .box13,
+  .box16 {
+    flex-direction: column;
+    padding: 20px;
+    text-align: center;
+  }
+
+  .box14,
+  .box15,
+  .box17,
+  .box18 {
+    width: 100%;
+    margin: 0;
+  }
+
+  .box19 {
+    font-size: 28px;
+  }
+
+  .box20 {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .box27 {
+    font-size: 24px;
+  }
+
+  .box28 {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .box33{
+    width: 300px;
+  }
+
+  .box34 {
+    flex-direction: column;
+    text-align: center;
+    align-items: center;
+  }
+}
